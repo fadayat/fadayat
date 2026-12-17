@@ -1,20 +1,14 @@
 # Fadayat
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/workspace-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/workspace-light.svg">
-  <img align="right" alt="Fadayat terminal and VoiceTyping workspace preview" src="assets/workspace-dark.svg" width="350">
-</picture>
+<img align="right" alt="Pixel art illustration of a developer working at a night desk with a monitor and desktop microphone" src="assets/workspace.webp" width="352">
 
-I write voice dictation and terminal tools for Linux, Windows, and Android. These tools run on explicit user triggers and keep credentials in the native OS keyring.
+I build voice input and terminal tools for Linux, Windows, and Android. Most of the work stays close to OS APIs like PipeWire, GTK3, Win32, and Android's `InputMethodService`.
+
+Live web demos are up at [voicetyping1.vercel.app](https://voicetyping1.vercel.app/) and [whatsapp-voice-transcriber-website.vercel.app](https://whatsapp-voice-transcriber-website.vercel.app/).
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=fadayat&label=Profile%20views&color=0969da&style=flat-square" alt="Profile views" />
 </p>
-
-- Active repos: [VoiceTyping](https://github.com/fadayat/voicetyping) (desktop dictation and Android IME) and [Sor](https://github.com/fadayat/sor-terminal-assistant) (Bash session helper)
-- Stack focus: Python, Kotlin, Jetpack Compose, JavaScript, Bash, PipeWire
-- Project pages: [VoiceTyping](https://voicetyping1.vercel.app/) and [Voice Note Transcriber](https://whatsapp-voice-transcriber-website.vercel.app/)
 
 ## Projects
 
